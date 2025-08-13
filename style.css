@@ -1,0 +1,52 @@
+table {
+    color: #fff;
+    text-align: center;
+    border-collapse: collapse;
+    font: normal 3em Arial, Helvetica, sans-serif;
+}
+
+tr {
+    height: 16.02vh;
+    background-color: #4e494d;
+}
+
+td {
+    width: 25vw;
+    border: 1px solid #4e494d;
+}
+
+#inputBox {
+    background-color: #494949;
+    text-align: right;
+    width: 100%;
+    font-size: 2em;
+    color: #fff;
+    border: 0px;
+}
+
+.digitButton{
+    background-color: #727171;
+    border-radius: 10px;
+}
+
+.digitButton:hover {
+    background-color: #444444;
+}
+
+.operatorButton {
+    background-color: #ff9e06;
+    border-radius: 10px;
+}
+
+.operatorButton:hover {
+    background-color: rgb(119, 65, 0);
+}
+
+.ACButton {
+    background-color: #656165;
+    border-radius: 10px;
+}
+
+.ACButton:hover {
+    background-color: black;
+}
